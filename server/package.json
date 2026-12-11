@@ -1,0 +1,13 @@
+{
+  "name": "inventory-dashboard-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST API for the inventory dashboard demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
